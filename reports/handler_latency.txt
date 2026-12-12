@@ -1,0 +1,3 @@
+register DED: handler recovery latency 8 cycles, rec_ok=1
+memory DED: handler recovery latency 8 cycles, rec_ok=1
+instruction parity: handler recovery latency 8 cycles, rec_ok=1

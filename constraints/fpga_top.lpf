@@ -1,0 +1,19 @@
+# Lattice ECP5 constraints for rtl/fpga/fpga_top.sv.
+# No board was available, so NO PIN LOCATIONS ARE ASSIGNED. Fill in the LOCATE
+# lines from your board's schematic before building a bitstream.
+BLOCK RESETPATHS;
+BLOCK ASYNCPATHS;
+FREQUENCY PORT "clk" 25 MHZ;
+# LOCATE COMP "clk"            SITE "<pin>";
+# LOCATE COMP "btn_reset"      SITE "<pin>";   # active high
+# LOCATE COMP "btn_inject"     SITE "<pin>";   # active high
+# LOCATE COMP "sw_scenario[0]" SITE "<pin>";   # [2:0]
+# LOCATE COMP "sw_handler"     SITE "<pin>";
+# LOCATE COMP "sw_sel[0]"      SITE "<pin>";   # [4:0]
+# LOCATE COMP "sw_byte[0]"     SITE "<pin>";   # [1:0]
+# LOCATE COMP "ld_en"          SITE "<pin>";   # optional serial loader
+# LOCATE COMP "ld_sck"         SITE "<pin>";
+# LOCATE COMP "ld_sdi"         SITE "<pin>";
+# LOCATE COMP "led_status[0]"  SITE "<pin>";   # [7:0]
+# LOCATE COMP "led_debug[0]"   SITE "<pin>";   # [7:0]
+# IOBUF PORT "clk" IO_TYPE=LVCMOS33;

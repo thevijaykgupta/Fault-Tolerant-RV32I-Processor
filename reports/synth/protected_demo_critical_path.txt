@@ -1,0 +1,317 @@
+placement seed 5 (median)
+Critical path report for clock '$glbnet$clk$TRELLIS_IO_IN' (posedge -> posedge):
+Info: curr total
+Info:  0.5  0.5  Source u_core.u_id_ex.q_rs1_TRELLIS_FF_Q_1.Q
+Info:  0.9  1.4    Net u_core.ex_rs1[3] budget 0.000000 ns (5,14) -> (5,14)
+Info:                Sink u_core.u_ex_mem.q_reg_write_LUT4_D_Z_LUT4_B_C_LUT4_Z_C_LUT4_Z.B
+Info:                Defined in:
+Info:                  /home/claude/fault_tolerant_riscv/rtl/fpga/fpga_top.sv:108.5-120.54
+Info:                  /home/claude/fault_tolerant_riscv/rtl/pipeline/id_ex.sv:41.22-41.27
+Info:                  /home/claude/fault_tolerant_riscv/rtl/riscv_top.sv:253.9-276.76
+Info:  0.2  1.7  Source u_core.u_ex_mem.q_reg_write_LUT4_D_Z_LUT4_B_C_LUT4_Z_C_LUT4_Z.F
+Info:  0.6  2.3    Net u_core.u_ex_mem.q_reg_write_LUT4_D_Z_LUT4_B_C_LUT4_Z_C[3] budget 0.000000 ns (5,14) -> (6,14)
+Info:                Sink u_core.u_ex_mem.q_reg_write_LUT4_D_Z_LUT4_B_C_LUT4_Z.D
+Info:                Defined in:
+Info:                  /usr/bin/../share/yosys/ecp5/cells_map.v:108.23-108.24
+Info:  0.2  2.5  Source u_core.u_ex_mem.q_reg_write_LUT4_D_Z_LUT4_B_C_LUT4_Z.F
+Info:  1.7  4.2    Net u_core.u_ex_mem.q_reg_write_LUT4_D_Z_LUT4_B_C[1] budget 0.000000 ns (6,14) -> (19,13)
+Info:                Sink u_core.u_ex_mem.q_reg_write_LUT4_D_Z_LUT4_B.C
+Info:                Defined in:
+Info:                  /usr/bin/../share/yosys/ecp5/cells_map.v:108.23-108.24
+Info:  0.2  4.5  Source u_core.u_ex_mem.q_reg_write_LUT4_D_Z_LUT4_B.F
+Info:  0.0  4.5    Net u_core.u_ex_mem.q_reg_write_LUT4_D_Z_LUT4_B_Z[3] budget 0.000000 ns (19,13) -> (19,13)
+Info:                Sink u_core.u_mem_wb.q_reg_write_LUT4_D_Z_LUT4_B.A
+Info:                Defined in:
+Info:                  /usr/bin/../share/yosys/ecp5/cells_map.v:108.23-108.24
+Info:  0.2  4.7  Source u_core.u_mem_wb.q_reg_write_LUT4_D_Z_LUT4_B.F
+Info:  1.0  5.8    Net u_core.u_mem_wb.q_reg_write_LUT4_D_Z_LUT4_B_Z[3] budget 0.000000 ns (19,13) -> (19,12)
+Info:                Sink u_core.g_ex_on.u_chk.rs1_val_PFUMX_Z_31_BLUT_LUT4_Z.D
+Info:                Defined in:
+Info:                  /usr/bin/../share/yosys/ecp5/cells_map.v:108.23-108.24
+Info:  0.4  6.2  Source u_core.g_ex_on.u_chk.rs1_val_PFUMX_Z_31_BLUT_LUT4_Z.OFX
+Info:  1.6  7.8    Net u_core.op_a[0] budget 0.000000 ns (19,12) -> (28,21)
+Info:                Sink u_core.g_ex_on.u_chk.alu_a_LUT4_Z_31.B
+Info:                Defined in:
+Info:                  /usr/bin/../share/yosys/ecp5/cells_map.v:108.23-108.24
+Info:  0.2  8.0  Source u_core.g_ex_on.u_chk.alu_a_LUT4_Z_31.F
+Info:  1.9  9.9    Net u_core.alu_a[0] budget 0.332000 ns (28,21) -> (33,18)
+Info:                Sink u_core.g_ex_on.u_chk.u_alu_primary.y_L6MUX21_Z_1_SD_LUT4_Z_C_L6MUX21_Z_1_D0_L6MUX21_Z_D0_PFUMX_Z_BLUT_LUT4_Z_C_CCU2C_S1_COUT_CCU2C_COUT_13$CCU2_COMB0.B
+Info:                Defined in:
+Info:                  /home/claude/fault_tolerant_riscv/rtl/fpga/fpga_top.sv:108.5-120.54
+Info:                  /home/claude/fault_tolerant_riscv/rtl/protection/datapath_checker.sv:13.23-13.28
+Info:                  /home/claude/fault_tolerant_riscv/rtl/riscv_top.sv:303.24-309.86
+Info:  0.4 10.4  Source u_core.g_ex_on.u_chk.u_alu_primary.y_L6MUX21_Z_1_SD_LUT4_Z_C_L6MUX21_Z_1_D0_L6MUX21_Z_D0_PFUMX_Z_BLUT_LUT4_Z_C_CCU2C_S1_COUT_CCU2C_COUT_13$CCU2_COMB0.FCO
+Info:  0.0 10.4    Net u_core.g_ex_on.u_chk.u_alu_primary.y_L6MUX21_Z_1_SD_LUT4_Z_C_L6MUX21_Z_1_D0_L6MUX21_Z_D0_PFUMX_Z_BLUT_LUT4_Z_C_CCU2C_S1_COUT_CCU2C_COUT_13$CCU2_FCI_INT budget 0.000000 ns (33,18) -> (33,18)
+Info:                Sink u_core.g_ex_on.u_chk.u_alu_primary.y_L6MUX21_Z_1_SD_LUT4_Z_C_L6MUX21_Z_1_D0_L6MUX21_Z_D0_PFUMX_Z_BLUT_LUT4_Z_C_CCU2C_S1_COUT_CCU2C_COUT_13$CCU2_COMB1.FCI
+Info:  0.0 10.4  Source u_core.g_ex_on.u_chk.u_alu_primary.y_L6MUX21_Z_1_SD_LUT4_Z_C_L6MUX21_Z_1_D0_L6MUX21_Z_D0_PFUMX_Z_BLUT_LUT4_Z_C_CCU2C_S1_COUT_CCU2C_COUT_13$CCU2_COMB1.FCO
+Info:  0.0 10.4    Net u_core.g_ex_on.u_chk.u_alu_primary.y_L6MUX21_Z_1_SD_LUT4_Z_C_L6MUX21_Z_1_D0_L6MUX21_Z_D0_PFUMX_Z_BLUT_LUT4_Z_C_CCU2C_S1_COUT[2] budget 0.000000 ns (33,18) -> (33,18)
+Info:                Sink u_core.g_ex_on.u_chk.u_alu_primary.y_L6MUX21_Z_1_SD_LUT4_Z_C_L6MUX21_Z_1_D0_L6MUX21_Z_D0_PFUMX_Z_BLUT_LUT4_Z_C_CCU2C_S1_COUT_CCU2C_COUT_3$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  /home/claude/fault_tolerant_riscv/rtl/core/alu.sv:17.18-17.23
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:38.23-38.25
+Info:  0.1 10.5  Source u_core.g_ex_on.u_chk.u_alu_primary.y_L6MUX21_Z_1_SD_LUT4_Z_C_L6MUX21_Z_1_D0_L6MUX21_Z_D0_PFUMX_Z_BLUT_LUT4_Z_C_CCU2C_S1_COUT_CCU2C_COUT_3$CCU2_COMB0.FCO
+Info:  0.0 10.5    Net u_core.g_ex_on.u_chk.u_alu_primary.y_L6MUX21_Z_1_SD_LUT4_Z_C_L6MUX21_Z_1_D0_L6MUX21_Z_D0_PFUMX_Z_BLUT_LUT4_Z_C_CCU2C_S1_COUT_CCU2C_COUT_3$CCU2_FCI_INT budget 0.000000 ns (33,18) -> (33,18)
+Info:                Sink u_core.g_ex_on.u_chk.u_alu_primary.y_L6MUX21_Z_1_SD_LUT4_Z_C_L6MUX21_Z_1_D0_L6MUX21_Z_D0_PFUMX_Z_BLUT_LUT4_Z_C_CCU2C_S1_COUT_CCU2C_COUT_3$CCU2_COMB1.FCI
+Info:  0.0 10.5  Source u_core.g_ex_on.u_chk.u_alu_primary.y_L6MUX21_Z_1_SD_LUT4_Z_C_L6MUX21_Z_1_D0_L6MUX21_Z_D0_PFUMX_Z_BLUT_LUT4_Z_C_CCU2C_S1_COUT_CCU2C_COUT_3$CCU2_COMB1.FCO
+Info:  0.0 10.5    Net u_core.g_ex_on.u_chk.u_alu_primary.y_L6MUX21_Z_1_SD_LUT4_Z_C_L6MUX21_Z_1_D0_L6MUX21_Z_D0_PFUMX_Z_BLUT_LUT4_Z_C_CCU2C_S1_COUT[4] budget 0.000000 ns (33,18) -> (33,18)
+Info:                Sink u_core.g_ex_on.u_chk.u_alu_primary.y_L6MUX21_Z_1_SD_LUT4_Z_C_L6MUX21_Z_1_D0_L6MUX21_Z_D0_PFUMX_Z_BLUT_LUT4_Z_C_CCU2C_S1_COUT_CCU2C_COUT_2$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  /home/claude/fault_tolerant_riscv/rtl/core/alu.sv:17.18-17.23
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:38.23-38.25
+Info:  0.1 10.5  Source u_core.g_ex_on.u_chk.u_alu_primary.y_L6MUX21_Z_1_SD_LUT4_Z_C_L6MUX21_Z_1_D0_L6MUX21_Z_D0_PFUMX_Z_BLUT_LUT4_Z_C_CCU2C_S1_COUT_CCU2C_COUT_2$CCU2_COMB0.FCO
+Info:  0.0 10.5    Net u_core.g_ex_on.u_chk.u_alu_primary.y_L6MUX21_Z_1_SD_LUT4_Z_C_L6MUX21_Z_1_D0_L6MUX21_Z_D0_PFUMX_Z_BLUT_LUT4_Z_C_CCU2C_S1_COUT_CCU2C_COUT_2$CCU2_FCI_INT budget 0.000000 ns (33,18) -> (33,18)
+Info:                Sink u_core.g_ex_on.u_chk.u_alu_primary.y_L6MUX21_Z_1_SD_LUT4_Z_C_L6MUX21_Z_1_D0_L6MUX21_Z_D0_PFUMX_Z_BLUT_LUT4_Z_C_CCU2C_S1_COUT_CCU2C_COUT_2$CCU2_COMB1.FCI
+Info:  0.0 10.5  Source u_core.g_ex_on.u_chk.u_alu_primary.y_L6MUX21_Z_1_SD_LUT4_Z_C_L6MUX21_Z_1_D0_L6MUX21_Z_D0_PFUMX_Z_BLUT_LUT4_Z_C_CCU2C_S1_COUT_CCU2C_COUT_2$CCU2_COMB1.FCO
+Info:  0.0 10.5    Net u_core.g_ex_on.u_chk.u_alu_primary.y_L6MUX21_Z_1_SD_LUT4_Z_C_L6MUX21_Z_1_D0_L6MUX21_Z_D0_PFUMX_Z_BLUT_LUT4_Z_C_CCU2C_S1_COUT[6] budget 0.000000 ns (33,18) -> (34,18)
+Info:                Sink u_core.g_ex_on.u_chk.u_alu_primary.y_L6MUX21_Z_1_SD_LUT4_Z_C_L6MUX21_Z_1_D0_L6MUX21_Z_D0_PFUMX_Z_BLUT_LUT4_Z_C_CCU2C_S1_COUT_CCU2C_COUT_1$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  /home/claude/fault_tolerant_riscv/rtl/core/alu.sv:17.18-17.23
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:38.23-38.25
+Info:  0.1 10.6  Source u_core.g_ex_on.u_chk.u_alu_primary.y_L6MUX21_Z_1_SD_LUT4_Z_C_L6MUX21_Z_1_D0_L6MUX21_Z_D0_PFUMX_Z_BLUT_LUT4_Z_C_CCU2C_S1_COUT_CCU2C_COUT_1$CCU2_COMB0.FCO
+Info:  0.0 10.6    Net u_core.g_ex_on.u_chk.u_alu_primary.y_L6MUX21_Z_1_SD_LUT4_Z_C_L6MUX21_Z_1_D0_L6MUX21_Z_D0_PFUMX_Z_BLUT_LUT4_Z_C_CCU2C_S1_COUT_CCU2C_COUT_1$CCU2_FCI_INT budget 0.000000 ns (34,18) -> (34,18)
+Info:                Sink u_core.g_ex_on.u_chk.u_alu_primary.y_L6MUX21_Z_1_SD_LUT4_Z_C_L6MUX21_Z_1_D0_L6MUX21_Z_D0_PFUMX_Z_BLUT_LUT4_Z_C_CCU2C_S1_COUT_CCU2C_COUT_1$CCU2_COMB1.FCI
+Info:  0.0 10.6  Source u_core.g_ex_on.u_chk.u_alu_primary.y_L6MUX21_Z_1_SD_LUT4_Z_C_L6MUX21_Z_1_D0_L6MUX21_Z_D0_PFUMX_Z_BLUT_LUT4_Z_C_CCU2C_S1_COUT_CCU2C_COUT_1$CCU2_COMB1.FCO
+Info:  0.0 10.6    Net u_core.g_ex_on.u_chk.u_alu_primary.y_L6MUX21_Z_1_SD_LUT4_Z_C_L6MUX21_Z_1_D0_L6MUX21_Z_D0_PFUMX_Z_BLUT_LUT4_Z_C_CCU2C_S1_COUT[8] budget 0.000000 ns (34,18) -> (34,18)
+Info:                Sink u_core.g_ex_on.u_chk.u_alu_primary.y_L6MUX21_Z_1_SD_LUT4_Z_C_L6MUX21_Z_1_D0_L6MUX21_Z_D0_PFUMX_Z_BLUT_LUT4_Z_C_CCU2C_S1_COUT_CCU2C_COUT$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  /home/claude/fault_tolerant_riscv/rtl/core/alu.sv:17.18-17.23
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:38.23-38.25
+Info:  0.1 10.7  Source u_core.g_ex_on.u_chk.u_alu_primary.y_L6MUX21_Z_1_SD_LUT4_Z_C_L6MUX21_Z_1_D0_L6MUX21_Z_D0_PFUMX_Z_BLUT_LUT4_Z_C_CCU2C_S1_COUT_CCU2C_COUT$CCU2_COMB0.FCO
+Info:  0.0 10.7    Net u_core.g_ex_on.u_chk.u_alu_primary.y_L6MUX21_Z_1_SD_LUT4_Z_C_L6MUX21_Z_1_D0_L6MUX21_Z_D0_PFUMX_Z_BLUT_LUT4_Z_C_CCU2C_S1_COUT_CCU2C_COUT$CCU2_FCI_INT budget 0.000000 ns (34,18) -> (34,18)
+Info:                Sink u_core.g_ex_on.u_chk.u_alu_primary.y_L6MUX21_Z_1_SD_LUT4_Z_C_L6MUX21_Z_1_D0_L6MUX21_Z_D0_PFUMX_Z_BLUT_LUT4_Z_C_CCU2C_S1_COUT_CCU2C_COUT$CCU2_COMB1.FCI
+Info:  0.0 10.7  Source u_core.g_ex_on.u_chk.u_alu_primary.y_L6MUX21_Z_1_SD_LUT4_Z_C_L6MUX21_Z_1_D0_L6MUX21_Z_D0_PFUMX_Z_BLUT_LUT4_Z_C_CCU2C_S1_COUT_CCU2C_COUT$CCU2_COMB1.FCO
+Info:  0.0 10.7    Net u_core.g_ex_on.u_chk.u_alu_primary.y_L6MUX21_Z_1_SD_LUT4_Z_C_L6MUX21_Z_1_D0_L6MUX21_Z_D0_PFUMX_Z_BLUT_LUT4_Z_C_CCU2C_S1_COUT[10] budget 0.000000 ns (34,18) -> (34,18)
+Info:                Sink u_core.g_ex_on.u_chk.u_alu_primary.y_L6MUX21_Z_1_SD_LUT4_Z_C_L6MUX21_Z_1_D0_L6MUX21_Z_D0_PFUMX_Z_BLUT_LUT4_Z_C_CCU2C_S1_COUT_CCU2C_COUT_12$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  /home/claude/fault_tolerant_riscv/rtl/core/alu.sv:17.18-17.23
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:38.23-38.25
+Info:  0.1 10.7  Source u_core.g_ex_on.u_chk.u_alu_primary.y_L6MUX21_Z_1_SD_LUT4_Z_C_L6MUX21_Z_1_D0_L6MUX21_Z_D0_PFUMX_Z_BLUT_LUT4_Z_C_CCU2C_S1_COUT_CCU2C_COUT_12$CCU2_COMB0.FCO
+Info:  0.0 10.7    Net u_core.g_ex_on.u_chk.u_alu_primary.y_L6MUX21_Z_1_SD_LUT4_Z_C_L6MUX21_Z_1_D0_L6MUX21_Z_D0_PFUMX_Z_BLUT_LUT4_Z_C_CCU2C_S1_COUT_CCU2C_COUT_12$CCU2_FCI_INT budget 0.000000 ns (34,18) -> (34,18)
+Info:                Sink u_core.g_ex_on.u_chk.u_alu_primary.y_L6MUX21_Z_1_SD_LUT4_Z_C_L6MUX21_Z_1_D0_L6MUX21_Z_D0_PFUMX_Z_BLUT_LUT4_Z_C_CCU2C_S1_COUT_CCU2C_COUT_12$CCU2_COMB1.FCI
+Info:  0.0 10.7  Source u_core.g_ex_on.u_chk.u_alu_primary.y_L6MUX21_Z_1_SD_LUT4_Z_C_L6MUX21_Z_1_D0_L6MUX21_Z_D0_PFUMX_Z_BLUT_LUT4_Z_C_CCU2C_S1_COUT_CCU2C_COUT_12$CCU2_COMB1.FCO
+Info:  0.0 10.7    Net u_core.g_ex_on.u_chk.u_alu_primary.y_L6MUX21_Z_1_SD_LUT4_Z_C_L6MUX21_Z_1_D0_L6MUX21_Z_D0_PFUMX_Z_BLUT_LUT4_Z_C_CCU2C_S1_COUT[12] budget 0.000000 ns (34,18) -> (34,18)
+Info:                Sink u_core.g_ex_on.u_chk.u_alu_primary.y_L6MUX21_Z_1_SD_LUT4_Z_C_L6MUX21_Z_1_D0_L6MUX21_Z_D0_PFUMX_Z_BLUT_LUT4_Z_C_CCU2C_S1_COUT_CCU2C_COUT_11$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  /home/claude/fault_tolerant_riscv/rtl/core/alu.sv:17.18-17.23
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:38.23-38.25
+Info:  0.1 10.8  Source u_core.g_ex_on.u_chk.u_alu_primary.y_L6MUX21_Z_1_SD_LUT4_Z_C_L6MUX21_Z_1_D0_L6MUX21_Z_D0_PFUMX_Z_BLUT_LUT4_Z_C_CCU2C_S1_COUT_CCU2C_COUT_11$CCU2_COMB0.FCO
+Info:  0.0 10.8    Net u_core.g_ex_on.u_chk.u_alu_primary.y_L6MUX21_Z_1_SD_LUT4_Z_C_L6MUX21_Z_1_D0_L6MUX21_Z_D0_PFUMX_Z_BLUT_LUT4_Z_C_CCU2C_S1_COUT_CCU2C_COUT_11$CCU2_FCI_INT budget 0.000000 ns (34,18) -> (34,18)
+Info:                Sink u_core.g_ex_on.u_chk.u_alu_primary.y_L6MUX21_Z_1_SD_LUT4_Z_C_L6MUX21_Z_1_D0_L6MUX21_Z_D0_PFUMX_Z_BLUT_LUT4_Z_C_CCU2C_S1_COUT_CCU2C_COUT_11$CCU2_COMB1.FCI
+Info:  0.0 10.8  Source u_core.g_ex_on.u_chk.u_alu_primary.y_L6MUX21_Z_1_SD_LUT4_Z_C_L6MUX21_Z_1_D0_L6MUX21_Z_D0_PFUMX_Z_BLUT_LUT4_Z_C_CCU2C_S1_COUT_CCU2C_COUT_11$CCU2_COMB1.FCO
+Info:  0.0 10.8    Net u_core.g_ex_on.u_chk.u_alu_primary.y_L6MUX21_Z_1_SD_LUT4_Z_C_L6MUX21_Z_1_D0_L6MUX21_Z_D0_PFUMX_Z_BLUT_LUT4_Z_C_CCU2C_S1_COUT[14] budget 0.000000 ns (34,18) -> (35,18)
+Info:                Sink u_core.g_ex_on.u_chk.u_alu_primary.y_L6MUX21_Z_1_SD_LUT4_Z_C_L6MUX21_Z_1_D0_L6MUX21_Z_D0_PFUMX_Z_BLUT_LUT4_Z_C_CCU2C_S1_COUT_CCU2C_COUT_10$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  /home/claude/fault_tolerant_riscv/rtl/core/alu.sv:17.18-17.23
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:38.23-38.25
+Info:  0.1 10.9  Source u_core.g_ex_on.u_chk.u_alu_primary.y_L6MUX21_Z_1_SD_LUT4_Z_C_L6MUX21_Z_1_D0_L6MUX21_Z_D0_PFUMX_Z_BLUT_LUT4_Z_C_CCU2C_S1_COUT_CCU2C_COUT_10$CCU2_COMB0.FCO
+Info:  0.0 10.9    Net u_core.g_ex_on.u_chk.u_alu_primary.y_L6MUX21_Z_1_SD_LUT4_Z_C_L6MUX21_Z_1_D0_L6MUX21_Z_D0_PFUMX_Z_BLUT_LUT4_Z_C_CCU2C_S1_COUT_CCU2C_COUT_10$CCU2_FCI_INT budget 0.000000 ns (35,18) -> (35,18)
+Info:                Sink u_core.g_ex_on.u_chk.u_alu_primary.y_L6MUX21_Z_1_SD_LUT4_Z_C_L6MUX21_Z_1_D0_L6MUX21_Z_D0_PFUMX_Z_BLUT_LUT4_Z_C_CCU2C_S1_COUT_CCU2C_COUT_10$CCU2_COMB1.FCI
+Info:  0.0 10.9  Source u_core.g_ex_on.u_chk.u_alu_primary.y_L6MUX21_Z_1_SD_LUT4_Z_C_L6MUX21_Z_1_D0_L6MUX21_Z_D0_PFUMX_Z_BLUT_LUT4_Z_C_CCU2C_S1_COUT_CCU2C_COUT_10$CCU2_COMB1.FCO
+Info:  0.0 10.9    Net u_core.g_ex_on.u_chk.u_alu_primary.y_L6MUX21_Z_1_SD_LUT4_Z_C_L6MUX21_Z_1_D0_L6MUX21_Z_D0_PFUMX_Z_BLUT_LUT4_Z_C_CCU2C_S1_COUT[16] budget 0.000000 ns (35,18) -> (35,18)
+Info:                Sink u_core.g_ex_on.u_chk.u_alu_primary.y_L6MUX21_Z_1_SD_LUT4_Z_C_L6MUX21_Z_1_D0_L6MUX21_Z_D0_PFUMX_Z_BLUT_LUT4_Z_C_CCU2C_S1_COUT_CCU2C_COUT_9$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  /home/claude/fault_tolerant_riscv/rtl/core/alu.sv:17.18-17.23
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:38.23-38.25
+Info:  0.1 11.0  Source u_core.g_ex_on.u_chk.u_alu_primary.y_L6MUX21_Z_1_SD_LUT4_Z_C_L6MUX21_Z_1_D0_L6MUX21_Z_D0_PFUMX_Z_BLUT_LUT4_Z_C_CCU2C_S1_COUT_CCU2C_COUT_9$CCU2_COMB0.FCO
+Info:  0.0 11.0    Net u_core.g_ex_on.u_chk.u_alu_primary.y_L6MUX21_Z_1_SD_LUT4_Z_C_L6MUX21_Z_1_D0_L6MUX21_Z_D0_PFUMX_Z_BLUT_LUT4_Z_C_CCU2C_S1_COUT_CCU2C_COUT_9$CCU2_FCI_INT budget 0.000000 ns (35,18) -> (35,18)
+Info:                Sink u_core.g_ex_on.u_chk.u_alu_primary.y_L6MUX21_Z_1_SD_LUT4_Z_C_L6MUX21_Z_1_D0_L6MUX21_Z_D0_PFUMX_Z_BLUT_LUT4_Z_C_CCU2C_S1_COUT_CCU2C_COUT_9$CCU2_COMB1.FCI
+Info:  0.0 11.0  Source u_core.g_ex_on.u_chk.u_alu_primary.y_L6MUX21_Z_1_SD_LUT4_Z_C_L6MUX21_Z_1_D0_L6MUX21_Z_D0_PFUMX_Z_BLUT_LUT4_Z_C_CCU2C_S1_COUT_CCU2C_COUT_9$CCU2_COMB1.FCO
+Info:  0.0 11.0    Net u_core.g_ex_on.u_chk.u_alu_primary.y_L6MUX21_Z_1_SD_LUT4_Z_C_L6MUX21_Z_1_D0_L6MUX21_Z_D0_PFUMX_Z_BLUT_LUT4_Z_C_CCU2C_S1_COUT[18] budget 0.000000 ns (35,18) -> (35,18)
+Info:                Sink u_core.g_ex_on.u_chk.u_alu_primary.y_L6MUX21_Z_1_SD_LUT4_Z_C_L6MUX21_Z_1_D0_L6MUX21_Z_D0_PFUMX_Z_BLUT_LUT4_Z_C_CCU2C_S1_COUT_CCU2C_COUT_8$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  /home/claude/fault_tolerant_riscv/rtl/core/alu.sv:17.18-17.23
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:38.23-38.25
+Info:  0.1 11.0  Source u_core.g_ex_on.u_chk.u_alu_primary.y_L6MUX21_Z_1_SD_LUT4_Z_C_L6MUX21_Z_1_D0_L6MUX21_Z_D0_PFUMX_Z_BLUT_LUT4_Z_C_CCU2C_S1_COUT_CCU2C_COUT_8$CCU2_COMB0.FCO
+Info:  0.0 11.0    Net u_core.g_ex_on.u_chk.u_alu_primary.y_L6MUX21_Z_1_SD_LUT4_Z_C_L6MUX21_Z_1_D0_L6MUX21_Z_D0_PFUMX_Z_BLUT_LUT4_Z_C_CCU2C_S1_COUT_CCU2C_COUT_8$CCU2_FCI_INT budget 0.000000 ns (35,18) -> (35,18)
+Info:                Sink u_core.g_ex_on.u_chk.u_alu_primary.y_L6MUX21_Z_1_SD_LUT4_Z_C_L6MUX21_Z_1_D0_L6MUX21_Z_D0_PFUMX_Z_BLUT_LUT4_Z_C_CCU2C_S1_COUT_CCU2C_COUT_8$CCU2_COMB1.FCI
+Info:  0.0 11.0  Source u_core.g_ex_on.u_chk.u_alu_primary.y_L6MUX21_Z_1_SD_LUT4_Z_C_L6MUX21_Z_1_D0_L6MUX21_Z_D0_PFUMX_Z_BLUT_LUT4_Z_C_CCU2C_S1_COUT_CCU2C_COUT_8$CCU2_COMB1.FCO
+Info:  0.0 11.0    Net u_core.g_ex_on.u_chk.u_alu_primary.y_L6MUX21_Z_1_SD_LUT4_Z_C_L6MUX21_Z_1_D0_L6MUX21_Z_D0_PFUMX_Z_BLUT_LUT4_Z_C_CCU2C_S1_COUT[20] budget 0.000000 ns (35,18) -> (35,18)
+Info:                Sink u_core.g_ex_on.u_chk.u_alu_primary.y_L6MUX21_Z_1_SD_LUT4_Z_C_L6MUX21_Z_1_D0_L6MUX21_Z_D0_PFUMX_Z_BLUT_LUT4_Z_C_CCU2C_S1_COUT_CCU2C_COUT_7$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  /home/claude/fault_tolerant_riscv/rtl/core/alu.sv:17.18-17.23
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:38.23-38.25
+Info:  0.1 11.1  Source u_core.g_ex_on.u_chk.u_alu_primary.y_L6MUX21_Z_1_SD_LUT4_Z_C_L6MUX21_Z_1_D0_L6MUX21_Z_D0_PFUMX_Z_BLUT_LUT4_Z_C_CCU2C_S1_COUT_CCU2C_COUT_7$CCU2_COMB0.FCO
+Info:  0.0 11.1    Net u_core.g_ex_on.u_chk.u_alu_primary.y_L6MUX21_Z_1_SD_LUT4_Z_C_L6MUX21_Z_1_D0_L6MUX21_Z_D0_PFUMX_Z_BLUT_LUT4_Z_C_CCU2C_S1_COUT_CCU2C_COUT_7$CCU2_FCI_INT budget 0.000000 ns (35,18) -> (35,18)
+Info:                Sink u_core.g_ex_on.u_chk.u_alu_primary.y_L6MUX21_Z_1_SD_LUT4_Z_C_L6MUX21_Z_1_D0_L6MUX21_Z_D0_PFUMX_Z_BLUT_LUT4_Z_C_CCU2C_S1_COUT_CCU2C_COUT_7$CCU2_COMB1.FCI
+Info:  0.0 11.1  Source u_core.g_ex_on.u_chk.u_alu_primary.y_L6MUX21_Z_1_SD_LUT4_Z_C_L6MUX21_Z_1_D0_L6MUX21_Z_D0_PFUMX_Z_BLUT_LUT4_Z_C_CCU2C_S1_COUT_CCU2C_COUT_7$CCU2_COMB1.FCO
+Info:  0.0 11.1    Net u_core.g_ex_on.u_chk.u_alu_primary.y_L6MUX21_Z_1_SD_LUT4_Z_C_L6MUX21_Z_1_D0_L6MUX21_Z_D0_PFUMX_Z_BLUT_LUT4_Z_C_CCU2C_S1_COUT[22] budget 0.000000 ns (35,18) -> (36,18)
+Info:                Sink u_core.g_ex_on.u_chk.u_alu_primary.y_L6MUX21_Z_1_SD_LUT4_Z_C_L6MUX21_Z_1_D0_L6MUX21_Z_D0_PFUMX_Z_BLUT_LUT4_Z_C_CCU2C_S1_COUT_CCU2C_COUT_6$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  /home/claude/fault_tolerant_riscv/rtl/core/alu.sv:17.18-17.23
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:38.23-38.25
+Info:  0.1 11.2  Source u_core.g_ex_on.u_chk.u_alu_primary.y_L6MUX21_Z_1_SD_LUT4_Z_C_L6MUX21_Z_1_D0_L6MUX21_Z_D0_PFUMX_Z_BLUT_LUT4_Z_C_CCU2C_S1_COUT_CCU2C_COUT_6$CCU2_COMB0.FCO
+Info:  0.0 11.2    Net u_core.g_ex_on.u_chk.u_alu_primary.y_L6MUX21_Z_1_SD_LUT4_Z_C_L6MUX21_Z_1_D0_L6MUX21_Z_D0_PFUMX_Z_BLUT_LUT4_Z_C_CCU2C_S1_COUT_CCU2C_COUT_6$CCU2_FCI_INT budget 0.000000 ns (36,18) -> (36,18)
+Info:                Sink u_core.g_ex_on.u_chk.u_alu_primary.y_L6MUX21_Z_1_SD_LUT4_Z_C_L6MUX21_Z_1_D0_L6MUX21_Z_D0_PFUMX_Z_BLUT_LUT4_Z_C_CCU2C_S1_COUT_CCU2C_COUT_6$CCU2_COMB1.FCI
+Info:  0.0 11.2  Source u_core.g_ex_on.u_chk.u_alu_primary.y_L6MUX21_Z_1_SD_LUT4_Z_C_L6MUX21_Z_1_D0_L6MUX21_Z_D0_PFUMX_Z_BLUT_LUT4_Z_C_CCU2C_S1_COUT_CCU2C_COUT_6$CCU2_COMB1.FCO
+Info:  0.0 11.2    Net u_core.g_ex_on.u_chk.u_alu_primary.y_L6MUX21_Z_1_SD_LUT4_Z_C_L6MUX21_Z_1_D0_L6MUX21_Z_D0_PFUMX_Z_BLUT_LUT4_Z_C_CCU2C_S1_COUT[24] budget 0.000000 ns (36,18) -> (36,18)
+Info:                Sink u_core.g_ex_on.u_chk.u_alu_primary.y_L6MUX21_Z_1_SD_LUT4_Z_C_L6MUX21_Z_1_D0_L6MUX21_Z_D0_PFUMX_Z_BLUT_LUT4_Z_C_CCU2C_S1_COUT_CCU2C_COUT_5$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  /home/claude/fault_tolerant_riscv/rtl/core/alu.sv:17.18-17.23
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:38.23-38.25
+Info:  0.1 11.2  Source u_core.g_ex_on.u_chk.u_alu_primary.y_L6MUX21_Z_1_SD_LUT4_Z_C_L6MUX21_Z_1_D0_L6MUX21_Z_D0_PFUMX_Z_BLUT_LUT4_Z_C_CCU2C_S1_COUT_CCU2C_COUT_5$CCU2_COMB0.FCO
+Info:  0.0 11.2    Net u_core.g_ex_on.u_chk.u_alu_primary.y_L6MUX21_Z_1_SD_LUT4_Z_C_L6MUX21_Z_1_D0_L6MUX21_Z_D0_PFUMX_Z_BLUT_LUT4_Z_C_CCU2C_S1_COUT_CCU2C_COUT_5$CCU2_FCI_INT budget 0.000000 ns (36,18) -> (36,18)
+Info:                Sink u_core.g_ex_on.u_chk.u_alu_primary.y_L6MUX21_Z_1_SD_LUT4_Z_C_L6MUX21_Z_1_D0_L6MUX21_Z_D0_PFUMX_Z_BLUT_LUT4_Z_C_CCU2C_S1_COUT_CCU2C_COUT_5$CCU2_COMB1.FCI
+Info:  0.0 11.2  Source u_core.g_ex_on.u_chk.u_alu_primary.y_L6MUX21_Z_1_SD_LUT4_Z_C_L6MUX21_Z_1_D0_L6MUX21_Z_D0_PFUMX_Z_BLUT_LUT4_Z_C_CCU2C_S1_COUT_CCU2C_COUT_5$CCU2_COMB1.FCO
+Info:  0.0 11.2    Net u_core.g_ex_on.u_chk.u_alu_primary.y_L6MUX21_Z_1_SD_LUT4_Z_C_L6MUX21_Z_1_D0_L6MUX21_Z_D0_PFUMX_Z_BLUT_LUT4_Z_C_CCU2C_S1_COUT[26] budget 0.000000 ns (36,18) -> (36,18)
+Info:                Sink u_core.g_ex_on.u_chk.u_alu_primary.y_L6MUX21_Z_1_SD_LUT4_Z_C_L6MUX21_Z_1_D0_L6MUX21_Z_D0_PFUMX_Z_BLUT_LUT4_Z_C_CCU2C_S1_COUT_CCU2C_COUT_4$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  /home/claude/fault_tolerant_riscv/rtl/core/alu.sv:17.18-17.23
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:38.23-38.25
+Info:  0.1 11.3  Source u_core.g_ex_on.u_chk.u_alu_primary.y_L6MUX21_Z_1_SD_LUT4_Z_C_L6MUX21_Z_1_D0_L6MUX21_Z_D0_PFUMX_Z_BLUT_LUT4_Z_C_CCU2C_S1_COUT_CCU2C_COUT_4$CCU2_COMB0.FCO
+Info:  0.0 11.3    Net u_core.g_ex_on.u_chk.u_alu_primary.y_L6MUX21_Z_1_SD_LUT4_Z_C_L6MUX21_Z_1_D0_L6MUX21_Z_D0_PFUMX_Z_BLUT_LUT4_Z_C_CCU2C_S1_COUT_CCU2C_COUT_4$CCU2_FCI_INT budget 0.000000 ns (36,18) -> (36,18)
+Info:                Sink u_core.g_ex_on.u_chk.u_alu_primary.y_L6MUX21_Z_1_SD_LUT4_Z_C_L6MUX21_Z_1_D0_L6MUX21_Z_D0_PFUMX_Z_BLUT_LUT4_Z_C_CCU2C_S1_COUT_CCU2C_COUT_4$CCU2_COMB1.FCI
+Info:  0.0 11.3  Source u_core.g_ex_on.u_chk.u_alu_primary.y_L6MUX21_Z_1_SD_LUT4_Z_C_L6MUX21_Z_1_D0_L6MUX21_Z_D0_PFUMX_Z_BLUT_LUT4_Z_C_CCU2C_S1_COUT_CCU2C_COUT_4$CCU2_COMB1.FCO
+Info:  0.0 11.3    Net u_core.g_ex_on.u_chk.u_alu_primary.y_L6MUX21_Z_1_SD_LUT4_Z_C_L6MUX21_Z_1_D0_L6MUX21_Z_D0_PFUMX_Z_BLUT_LUT4_Z_C_CCU2C_S1_COUT[28] budget 0.000000 ns (36,18) -> (36,18)
+Info:                Sink u_core.g_ex_on.u_chk.u_alu_primary.y_L6MUX21_Z_1_SD_LUT4_Z_C_L6MUX21_Z_1_D0_L6MUX21_Z_D0_PFUMX_Z_BLUT_LUT4_Z_C_CCU2C_S1$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  /home/claude/fault_tolerant_riscv/rtl/core/alu.sv:17.18-17.23
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:38.23-38.25
+Info:  0.1 11.4  Source u_core.g_ex_on.u_chk.u_alu_primary.y_L6MUX21_Z_1_SD_LUT4_Z_C_L6MUX21_Z_1_D0_L6MUX21_Z_D0_PFUMX_Z_BLUT_LUT4_Z_C_CCU2C_S1$CCU2_COMB0.FCO
+Info:  0.0 11.4    Net u_core.g_ex_on.u_chk.u_alu_primary.y_L6MUX21_Z_1_SD_LUT4_Z_C_L6MUX21_Z_1_D0_L6MUX21_Z_D0_PFUMX_Z_BLUT_LUT4_Z_C_CCU2C_S1$CCU2_FCI_INT budget 0.000000 ns (36,18) -> (36,18)
+Info:                Sink u_core.g_ex_on.u_chk.u_alu_primary.y_L6MUX21_Z_1_SD_LUT4_Z_C_L6MUX21_Z_1_D0_L6MUX21_Z_D0_PFUMX_Z_BLUT_LUT4_Z_C_CCU2C_S1$CCU2_COMB1.FCI
+Info:  0.4 11.8  Source u_core.g_ex_on.u_chk.u_alu_primary.y_L6MUX21_Z_1_SD_LUT4_Z_C_L6MUX21_Z_1_D0_L6MUX21_Z_D0_PFUMX_Z_BLUT_LUT4_Z_C_CCU2C_S1$CCU2_COMB1.F
+Info:  1.0 12.8    Net u_core.g_ex_on.u_chk.u_alu_primary.y_L6MUX21_Z_1_SD_LUT4_Z_C_L6MUX21_Z_1_D0_L6MUX21_Z_D0_PFUMX_Z_BLUT_LUT4_Z_C[0] budget 0.435000 ns (36,18) -> (41,17)
+Info:                Sink u_core.g_ex_on.u_chk.u_alu_primary.y_L6MUX21_Z_1_SD_LUT4_Z_C_L6MUX21_Z_1_D0_L6MUX21_Z_D0_PFUMX_Z_BLUT_LUT4_Z.C
+Info:                Defined in:
+Info:                  /usr/bin/../share/yosys/ecp5/cells_map.v:108.23-108.24
+Info:  0.4 13.2  Source u_core.g_ex_on.u_chk.u_alu_primary.y_L6MUX21_Z_1_SD_LUT4_Z_C_L6MUX21_Z_1_D0_L6MUX21_Z_D0_PFUMX_Z_BLUT_LUT4_Z.OFX
+Info:  0.0 13.2    Net u_core.g_ex_on.u_chk.u_alu_primary.y_L6MUX21_Z_1_SD_LUT4_Z_C_L6MUX21_Z_1_D0_L6MUX21_Z_D0 budget 0.000000 ns (41,17) -> (41,17)
+Info:                Sink u_core.g_ex_on.u_chk.u_alu_primary.y_L6MUX21_Z_1_SD_LUT4_Z_C_L6MUX21_Z_1_D0_L6MUX21_Z_D1_PFUMX_Z_ALUT_LUT4_Z.FXA
+Info:                Defined in:
+Info:                  /usr/bin/../share/yosys/ecp5/cells_map.v:157.50-157.52
+Info:  0.2 13.4  Source u_core.g_ex_on.u_chk.u_alu_primary.y_L6MUX21_Z_1_SD_LUT4_Z_C_L6MUX21_Z_1_D0_L6MUX21_Z_D1_PFUMX_Z_ALUT_LUT4_Z.OFX
+Info:  0.0 13.4    Net u_core.g_ex_on.u_chk.u_alu_primary.y_L6MUX21_Z_1_SD_LUT4_Z_C_L6MUX21_Z_1_D0 budget 0.000000 ns (41,17) -> (41,17)
+Info:                Sink u_core.g_ex_on.u_chk.u_alu_primary.y_L6MUX21_Z_1_SD_LUT4_Z_C_L6MUX21_Z_1_D1_L6MUX21_Z_D0_PFUMX_Z_ALUT_LUT4_Z.FXA
+Info:                Defined in:
+Info:                  /usr/bin/../share/yosys/ecp5/cells_map.v:157.66-157.68
+Info:  0.2 13.7  Source u_core.g_ex_on.u_chk.u_alu_primary.y_L6MUX21_Z_1_SD_LUT4_Z_C_L6MUX21_Z_1_D1_L6MUX21_Z_D0_PFUMX_Z_ALUT_LUT4_Z.OFX
+Info:  0.8 14.5    Net u_core.g_ex_on.u_chk.u_alu_primary.y_L6MUX21_Z_1_SD_LUT4_Z_C[3] budget 3.486000 ns (41,17) -> (41,18)
+Info:                Sink u_core.g_ex_on.u_chk.u_alu_primary.y_L6MUX21_Z_1_SD_LUT4_Z.D
+Info:                Defined in:
+Info:                  /usr/bin/../share/yosys/ecp5/cells_map.v:108.23-108.24
+Info:  0.2 14.7  Source u_core.g_ex_on.u_chk.u_alu_primary.y_L6MUX21_Z_1_SD_LUT4_Z.F
+Info:  0.7 15.4    Net u_core.g_ex_on.u_chk.u_alu_primary.y_L6MUX21_Z_1_SD[6] budget 0.871000 ns (41,18) -> (41,20)
+Info:                Sink u_core.g_ex_on.u_chk.u_alu_primary.y_L6MUX21_Z_1_D1_L6MUX21_Z_D0_PFUMX_Z_ALUT_LUT4_Z.M
+Info:                Defined in:
+Info:                  /usr/bin/../share/yosys/ecp5/cells_map.v:108.23-108.24
+Info:  0.3 15.7  Source u_core.g_ex_on.u_chk.u_alu_primary.y_L6MUX21_Z_1_D1_L6MUX21_Z_D0_PFUMX_Z_ALUT_LUT4_Z.OFX
+Info:  1.9 17.6    Net u_core.alu_y[29] budget 0.871000 ns (41,20) -> (25,25)
+Info:                Sink u_core.g_ex_on.u_chk.k1_LUT4_B_Z_PFUMX_ALUT_Z_PFUMX_Z_1_C0_LUT4_Z.C
+Info:                Defined in:
+Info:                  /home/claude/fault_tolerant_riscv/rtl/fpga/fpga_top.sv:108.5-120.54
+Info:                  /home/claude/fault_tolerant_riscv/rtl/pipeline/ex_mem.sv:10.23-10.29
+Info:                  /home/claude/fault_tolerant_riscv/rtl/riscv_top.sv:347.10-360.88
+Info:  0.2 17.8  Source u_core.g_ex_on.u_chk.k1_LUT4_B_Z_PFUMX_ALUT_Z_PFUMX_Z_1_C0_LUT4_Z.F
+Info:  0.4 18.2    Net u_core.g_ex_on.u_chk.k1_LUT4_B_Z_PFUMX_ALUT_Z_PFUMX_Z_1_C0[4] budget 0.792000 ns (25,25) -> (25,25)
+Info:                Sink u_core.g_ex_on.u_chk.k1_LUT4_B_Z_PFUMX_ALUT_Z_PFUMX_Z_1_BLUT_LUT4_Z.M
+Info:                Defined in:
+Info:                  /usr/bin/../share/yosys/ecp5/cells_map.v:108.23-108.24
+Info:  0.3 18.4  Source u_core.g_ex_on.u_chk.k1_LUT4_B_Z_PFUMX_ALUT_Z_PFUMX_Z_1_BLUT_LUT4_Z.OFX
+Info:  1.2 19.6    Net u_core.g_ex_on.u_chk.k1_LUT4_B_Z_PFUMX_ALUT_Z[1] budget 0.792000 ns (25,25) -> (25,21)
+Info:                Sink u_core.g_ex_on.u_chk.k1_LUT4_B_Z_PFUMX_ALUT_Z_LUT4_A.B
+Info:                Defined in:
+Info:                  /usr/bin/../share/yosys/ecp5/cells_map.v:108.23-108.24
+Info:  0.2 19.8  Source u_core.g_ex_on.u_chk.k1_LUT4_B_Z_PFUMX_ALUT_Z_LUT4_A.F
+Info:  1.1 20.9    Net u_core.g_ex_on.u_chk.k1_LUT4_B_Z_PFUMX_ALUT_Z_LUT4_A_Z[3] budget 0.735000 ns (25,21) -> (23,20)
+Info:                Sink u_core.br_taken_LUT4_D_1_Z_LUT4_Z_1_A_PFUMX_Z_1_ALUT_LUT4_Z.D
+Info:                Defined in:
+Info:                  /usr/bin/../share/yosys/ecp5/cells_map.v:108.23-108.24
+Info:  0.2 21.2  Source u_core.br_taken_LUT4_D_1_Z_LUT4_Z_1_A_PFUMX_Z_1_ALUT_LUT4_Z.F
+Info:  0.0 21.2    Net u_core.br_taken_LUT4_D_1_Z_LUT4_Z_1_A_PFUMX_Z_1_ALUT budget 0.735000 ns (23,20) -> (23,20)
+Info:                Sink u_core.br_taken_LUT4_D_1_Z_LUT4_Z_1_A_PFUMX_Z_1_BLUT_LUT4_Z.F1
+Info:                Defined in:
+Info:                  /usr/bin/../share/yosys/ecp5/cells_map.v:133.22-133.24
+Info:  0.2 21.4  Source u_core.br_taken_LUT4_D_1_Z_LUT4_Z_1_A_PFUMX_Z_1_BLUT_LUT4_Z.OFX
+Info:  1.2 22.6    Net u_core.br_taken_LUT4_D_1_Z_LUT4_Z_1_A[0] budget 0.735000 ns (23,20) -> (11,19)
+Info:                Sink u_core.br_taken_LUT4_D_1_Z_LUT4_Z_1.A
+Info:                Defined in:
+Info:                  /usr/bin/../share/yosys/ecp5/cells_map.v:108.23-108.24
+Info:  0.2 22.8  Source u_core.br_taken_LUT4_D_1_Z_LUT4_Z_1.F
+Info:  3.1 25.9    Net s_dp_TRELLIS_FF_Q_CE_LUT4_Z_D_LUT4_Z_B_LUT4_C_Z_PFUMX_ALUT_Z[1] budget 1.323000 ns (11,19) -> (40,4)
+Info:                Sink s_dp_TRELLIS_FF_Q_CE_LUT4_Z_D_LUT4_Z_B_LUT4_C_Z_PFUMX_ALUT_Z_LUT4_D.B
+Info:                Defined in:
+Info:                  /usr/bin/../share/yosys/ecp5/cells_map.v:108.23-108.24
+Info:  0.4 26.3  Source s_dp_TRELLIS_FF_Q_CE_LUT4_Z_D_LUT4_Z_B_LUT4_C_Z_PFUMX_ALUT_Z_LUT4_D.OFX
+Info:  1.5 27.8    Net s_dp_TRELLIS_FF_Q_CE_LUT4_Z_D_LUT4_Z_B_LUT4_C_Z_PFUMX_ALUT_Z_LUT4_D_Z_PFUMX_BLUT_Z[1] budget 1.323000 ns (40,4) -> (24,4)
+Info:                Sink u_core.g_rec_on.u_rec.episode_TRELLIS_FF_Q_DI_PFUMX_Z_ALUT_LUT4_Z.D
+Info:                Defined in:
+Info:                  /usr/bin/../share/yosys/ecp5/cells_map.v:108.23-108.24
+Info:  0.2 28.0  Source u_core.g_rec_on.u_rec.episode_TRELLIS_FF_Q_DI_PFUMX_Z_ALUT_LUT4_Z.F
+Info:  0.0 28.0    Net u_core.g_rec_on.u_rec.episode_TRELLIS_FF_Q_DI_PFUMX_Z_ALUT budget 1.323000 ns (24,4) -> (24,4)
+Info:                Sink u_core.u_perf.rec_ok_LUT4_C.F1
+Info:                Defined in:
+Info:                  /usr/bin/../share/yosys/ecp5/cells_map.v:133.22-133.24
+Info:  0.2 28.2  Source u_core.u_perf.rec_ok_LUT4_C.OFX
+Info:  0.7 28.9    Net u_core.g_rec_on.u_rec.episode_TRELLIS_FF_Q_DI budget 1.323000 ns (24,4) -> (24,3)
+Info:                Sink u_core.g_rec_on.u_rec.episode_TRELLIS_FF_Q.M
+Info:  0.0 28.9  Setup u_core.g_rec_on.u_rec.episode_TRELLIS_FF_Q.M
+Info: 7.5 ns logic, 21.4 ns routing
+
+Info: Critical path report for cross-domain path '<async>' -> 'posedge $glbnet$clk$TRELLIS_IO_IN':
+Info: curr total
+Info:  0.0  0.0  Source sw_sel[2]$tr_io.O
+Info:  8.3  8.3    Net sw_sel[2]$TRELLIS_IO_IN budget 3.793000 ns (96,95) -> (48,13)
+Info:                Sink u_core.g_rec_on.u_rec.mcause_LUT4_B_Z_LUT4_Z_2_B_PFUMX_Z_C0_LUT4_Z_C_LUT4_Z.A
+Info:                Defined in:
+Info:                  /home/claude/fault_tolerant_riscv/rtl/fpga/fpga_top.sv:108.5-120.54
+Info:                  /home/claude/fault_tolerant_riscv/rtl/monitoring/performance_counters.sv:24.23-24.26
+Info:                  /home/claude/fault_tolerant_riscv/rtl/riscv_top.sv:560.24-569.38
+Info:  0.2  8.5  Source u_core.g_rec_on.u_rec.mcause_LUT4_B_Z_LUT4_Z_2_B_PFUMX_Z_C0_LUT4_Z_C_LUT4_Z.F
+Info:  1.8 10.3    Net u_core.g_rec_on.u_rec.mcause_LUT4_B_Z_LUT4_Z_2_B_PFUMX_Z_C0_LUT4_Z_C[0] budget 3.793000 ns (48,13) -> (49,4)
+Info:                Sink u_core.g_rec_on.u_rec.mcause_LUT4_B_2_Z_LUT4_Z_2_B_PFUMX_Z_C0_LUT4_Z.C
+Info:                Defined in:
+Info:                  /usr/bin/../share/yosys/ecp5/cells_map.v:108.23-108.24
+Info:  0.2 10.5  Source u_core.g_rec_on.u_rec.mcause_LUT4_B_2_Z_LUT4_Z_2_B_PFUMX_Z_C0_LUT4_Z.F
+Info:  1.0 11.6    Net u_core.g_rec_on.u_rec.mcause_LUT4_B_2_Z_LUT4_Z_2_B_PFUMX_Z_C0[4] budget 3.793000 ns (49,4) -> (49,8)
+Info:                Sink u_core.g_rec_on.u_rec.mcause_LUT4_B_2_Z_LUT4_Z_2_B_PFUMX_Z_BLUT_LUT4_Z.M
+Info:                Defined in:
+Info:                  /usr/bin/../share/yosys/ecp5/cells_map.v:108.23-108.24
+Info:  0.3 11.8  Source u_core.g_rec_on.u_rec.mcause_LUT4_B_2_Z_LUT4_Z_2_B_PFUMX_Z_BLUT_LUT4_Z.OFX
+Info:  1.1 13.0    Net u_core.g_rec_on.u_rec.mcause_LUT4_B_2_Z_LUT4_Z_2_B[0] budget 3.793000 ns (49,8) -> (42,8)
+Info:                Sink u_core.g_rec_on.u_rec.mcause_LUT4_B_2_Z_LUT4_Z_2.B
+Info:                Defined in:
+Info:                  /usr/bin/../share/yosys/ecp5/cells_map.v:108.23-108.24
+Info:  0.2 13.2  Source u_core.g_rec_on.u_rec.mcause_LUT4_B_2_Z_LUT4_Z_2.F
+Info:  1.2 14.4    Net u_core.g_rec_on.u_rec.mcause_LUT4_B_2_Z[1] budget 3.793000 ns (42,8) -> (41,14)
+Info:                Sink u_core.g_rec_on.u_rec.mcause_LUT4_B_2_Z_LUT4_A.B
+Info:                Defined in:
+Info:                  /usr/bin/../share/yosys/ecp5/cells_map.v:108.23-108.24
+Info:  0.2 14.6  Source u_core.g_rec_on.u_rec.mcause_LUT4_B_2_Z_LUT4_A.F
+Info:  0.0 14.6    Net u_core.g_rec_on.u_rec.mcause_LUT4_B_2_Z_LUT4_A_Z budget 3.793000 ns (41,14) -> (41,14)
+Info:                Sink u_core.g_rec_on.u_rec.mcause_LUT4_B_2_Z_PFUMX_C0_BLUT_LUT4_Z.F1
+Info:                Defined in:
+Info:                  /usr/bin/../share/yosys/ecp5/cells_map.v:133.22-133.24
+Info:  0.2 14.8  Source u_core.g_rec_on.u_rec.mcause_LUT4_B_2_Z_PFUMX_C0_BLUT_LUT4_Z.OFX
+Info:  0.7 15.4    Net u_core.g_rec_on.u_rec.mcause_LUT4_B_2_Z_PFUMX_C0_Z[3] budget 3.793000 ns (41,14) -> (41,15)
+Info:                Sink led_debug_TRELLIS_FF_Q_DI_LUT4_Z_6_B_LUT4_Z_A_LUT4_Z_2.D
+Info:                Defined in:
+Info:                  /usr/bin/../share/yosys/ecp5/cells_map.v:108.23-108.24
+Info:  0.2 15.7  Source led_debug_TRELLIS_FF_Q_DI_LUT4_Z_6_B_LUT4_Z_A_LUT4_Z_2.F
+Info:  1.3 17.0    Net led_debug_TRELLIS_FF_Q_DI_LUT4_Z_6_B_LUT4_Z_A[3] budget 3.792000 ns (41,15) -> (50,16)
+Info:                Sink led_debug_TRELLIS_FF_Q_DI_LUT4_Z_6_B_LUT4_Z.D
+Info:                Defined in:
+Info:                  /usr/bin/../share/yosys/ecp5/cells_map.v:108.23-108.24
+Info:  0.2 17.2  Source led_debug_TRELLIS_FF_Q_DI_LUT4_Z_6_B_LUT4_Z.F
+Info:  1.6 18.8    Net led_debug_TRELLIS_FF_Q_DI_LUT4_Z_6_B[0] budget 3.792000 ns (50,16) -> (51,26)
+Info:                Sink led_debug_TRELLIS_FF_Q_DI_LUT4_Z_6.B
+Info:                Defined in:
+Info:                  /usr/bin/../share/yosys/ecp5/cells_map.v:108.23-108.24
+Info:  0.2 19.0  Source led_debug_TRELLIS_FF_Q_DI_LUT4_Z_6.F
+Info:  0.1 19.2    Net led_debug_TRELLIS_FF_Q_DI[1] budget 3.792000 ns (51,26) -> (51,26)
+Info:                Sink led_debug_TRELLIS_FF_Q_6.DI
+Info:                Defined in:
+Info:                  /home/claude/fault_tolerant_riscv/rtl/fpga/fpga_top.sv:0.0-0.0
+Info:                  /usr/bin/../share/yosys/techmap.v:137.23-137.24
+Info:  0.0 19.2  Setup led_debug_TRELLIS_FF_Q_6.DI
+Info: 2.1 ns logic, 17.1 ns routing
+
+Info: Critical path report for cross-domain path 'posedge $glbnet$clk$TRELLIS_IO_IN' -> '<async>':
+Info: curr total
+Info:  0.5  0.5  Source led_debug_TRELLIS_FF_Q.Q
+Info:  5.8  6.3    Net led_debug[7]$TRELLIS_IO_OUT budget 39.474998 ns (47,28) -> (18,95)
+Info:                Sink led_debug[7]$tr_io.I
+Info:                Defined in:
+Info:                  /home/claude/fault_tolerant_riscv/rtl/fpga/fpga_top.sv:37.22-37.31
+Info: 0.5 ns logic, 5.8 ns routing
+
+Info: 

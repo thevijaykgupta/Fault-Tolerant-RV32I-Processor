@@ -1,0 +1,86 @@
+Printing statistics.
+
+=== alu ===
+
+   Number of wires:               2453
+   Number of wire bits:           3645
+   Number of public wires:        2453
+   Number of public wire bits:    3645
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:               2711
+     CCU2C                          64
+     L6MUX21                       425
+     LUT4                         1508
+     PFUMX                         714
+
+=== branch_unit ===
+
+   Number of wires:                 89
+   Number of wire bits:            593
+   Number of public wires:          89
+   Number of public wire bits:     593
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                169
+     CCU2C                          48
+     L6MUX21                        11
+     LUT4                           91
+     PFUMX                          19
+
+=== fpga_top ===
+
+   Number of wires:               4848
+   Number of wire bits:          14436
+   Number of public wires:        4848
+   Number of public wire bits:   14436
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:               6920
+     CCU2C                         327
+     DP16KD                          5
+     L6MUX21                       403
+     LUT4                         3999
+     PFUMX                         829
+     TRELLIS_DPR16X4                40
+     TRELLIS_FF                   1313
+     alu                             2
+     branch_unit                     2
+
+=== design hierarchy ===
+
+   fpga_top                          1
+     alu                             2
+     branch_unit                     2
+
+   Number of wires:               9932
+   Number of wire bits:          22912
+   Number of public wires:        9932
+   Number of public wire bits:   22912
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:              12676
+     CCU2C                         551
+     DP16KD                          5
+     L6MUX21                      1275
+     LUT4                         7197
+     PFUMX                        2295
+     TRELLIS_DPR16X4                40
+     TRELLIS_FF                   1313
+
+30. Executing Verilog backend.
+
+30.1. Executing BMUXMAP pass.
+
+30.2. Executing DEMUXMAP pass.
+Dumping module `\alu'.
+Dumping module `\branch_unit'.
+Dumping module `\fpga_top'.
+
+End of script. Logfile hash: eb67361fac, CPU: user 12.23s system 0.11s, MEM: 185.80 MB peak
+Yosys 0.33 (git sha1 2584903a060)
+Time spent: 19% 1x abc (2 sec), 15% 40x opt_expr (2 sec), ...

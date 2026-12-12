@@ -1,0 +1,3 @@
+with keep attributes     LUT4= 3269  comparator_constant_zero=False  kept_instances={'alu': '2', 'branch_unit': '2'}
+without (-DNO_KEEP)      LUT4=  883  comparator_constant_zero=True  kept_instances={}
+RESULT: redundancy preserved only with the attributes, as intended

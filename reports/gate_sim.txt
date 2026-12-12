@@ -1,0 +1,21 @@
+PASS  protected  hazards  fault-free                 retired=146 mcause=0 sec=0 ded=0 ipar=0 mismatch=0 
+PASS  protected  victim   fault-free                 retired=336 mcause=0 sec=0 ded=0 ipar=0 mismatch=0 
+PASS  protected  victim   RF single                  retired=336 mcause=0 sec=1 ded=0 ipar=0 mismatch=0 
+PASS  protected  victim   RF double                  retired=308 mcause=2 sec=0 ded=1 ipar=0 mismatch=0 
+PASS  protected  victim   DMEM single                retired=336 mcause=0 sec=1 ded=0 ipar=0 mismatch=0 
+PASS  protected  victim   DMEM double                retired=309 mcause=3 sec=0 ded=1 ipar=0 mismatch=0 
+PASS  protected  victim   DMEM double, handler       retired=317 mcause=3 sec=0 ded=1 ipar=0 mismatch=0 
+PASS  protected  victim   IMEM single                retired=311 mcause=1 sec=0 ded=0 ipar=1 mismatch=0 
+PASS  protected  victim   ALU transient              retired=336 mcause=0 sec=0 ded=0 ipar=0 mismatch=1 
+PASS  protected  victim   redundant ALU transient    retired=336 mcause=0 sec=0 ded=0 ipar=0 mismatch=1 
+PASS  protected  victim   ALU permanent              retired=63 mcause=4 sec=0 ded=0 ipar=0 mismatch=4 
+PASS  protected  victim   branch decision            retired=336 mcause=0 sec=0 ded=0 ipar=0 mismatch=1 
+PASS  protected  add      fault-free                 retired=429 mcause=0 sec=0 ded=0 ipar=0 mismatch=0 
+PASS  protected  sra      fault-free                 retired=476 mcause=0 sec=0 ded=0 ipar=0 mismatch=0 
+PASS  protected  sb       fault-free                 retired=418 mcause=0 sec=0 ded=0 ipar=0 mismatch=0 
+PASS  protected  sh       fault-free                 retired=471 mcause=0 sec=0 ded=0 ipar=0 mismatch=0 
+PASS  protected  lb       fault-free                 retired=217 mcause=0 sec=0 ded=0 ipar=0 mismatch=0 
+PASS  protected  bge      fault-free                 retired=273 mcause=0 sec=0 ded=0 ipar=0 mismatch=0 
+PASS  protected  jalr     fault-free                 retired=79 mcause=0 sec=0 ded=0 ipar=0 mismatch=0 
+PASS  baseline   hazards  fault-free                 retired=146 
+20/20 gate-level cases match RTL

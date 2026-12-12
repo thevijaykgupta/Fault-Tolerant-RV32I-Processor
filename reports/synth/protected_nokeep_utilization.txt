@@ -1,0 +1,30 @@
+Printing statistics.
+
+=== fpga_top ===
+
+   Number of wires:               5984
+   Number of wire bits:          16753
+   Number of public wires:        5984
+   Number of public wire bits:   16753
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:               8139
+     CCU2C                         407
+     DP16KD                          5
+     L6MUX21                       597
+     LUT4                         4647
+     PFUMX                        1223
+     TRELLIS_DPR16X4                40
+     TRELLIS_FF                   1220
+
+30. Executing Verilog backend.
+
+30.1. Executing BMUXMAP pass.
+
+30.2. Executing DEMUXMAP pass.
+Dumping module `\fpga_top'.
+
+End of script. Logfile hash: 77db44dab5, CPU: user 9.77s system 0.13s, MEM: 172.12 MB peak
+Yosys 0.33 (git sha1 2584903a060)
+Time spent: 19% 1x abc (2 sec), 17% 7x techmap (2 sec), ...

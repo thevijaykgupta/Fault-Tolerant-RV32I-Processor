@@ -1,0 +1,10 @@
+PASS  normal execution       scenario=0 handler=0 status=00000000 corrected=0 ded=0 iparity=0 mismatch=0 recovered=0 failed=0 mcause=0 gpio=65 instret=665
+PASS  register single-bit    scenario=1 handler=0 status=00001000 corrected=45 ded=0 iparity=0 mismatch=0 recovered=0 failed=0 mcause=0 gpio=64 instret=662
+PASS  memory single-bit      scenario=2 handler=0 status=00001000 corrected=46 ded=0 iparity=0 mismatch=0 recovered=0 failed=0 mcause=0 gpio=64 instret=662
+PASS  memory double-bit      scenario=3 handler=0 status=00010110 corrected=0 ded=1 iparity=0 mismatch=0 recovered=0 failed=1 mcause=3 gpio=14 instret=155
+PASS  instruction parity     scenario=4 handler=0 status=00100110 corrected=0 ded=0 iparity=1 mismatch=0 recovered=0 failed=1 mcause=1 gpio=15 instret=162
+PASS  ALU transient          scenario=5 handler=0 status=11000000 corrected=0 ded=0 iparity=0 mismatch=1 recovered=1 failed=0 mcause=0 gpio=64 instret=662
+PASS  ALU permanent          scenario=6 handler=0 status=01000110 corrected=0 ded=0 iparity=0 mismatch=4 recovered=0 failed=1 mcause=4 gpio=14 instret=155
+PASS  register double-bit    scenario=7 handler=0 status=00010110 corrected=0 ded=1 iparity=0 mismatch=0 recovered=0 failed=1 mcause=2 gpio=15 instret=163
+PASS  memory double-bit      scenario=3 handler=1 status=10010100 corrected=0 ded=1 iparity=0 mismatch=0 recovered=1 failed=0 mcause=3 gpio=3 instret=376
+PASS  instruction parity     scenario=4 handler=1 status=10100000 corrected=0 ded=0 iparity=1 mismatch=0 recovered=1 failed=0 mcause=1 gpio=1 instret=380

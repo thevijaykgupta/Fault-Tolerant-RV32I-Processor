@@ -1,0 +1,3 @@
+RESULT single-bit: 1014/1014 corrected (26 data words x 39 positions)
+RESULT double-bit: 19266/19266 detected (26 data words x 741 pairs)
+RESULT triple-bit (model): 2807 flagged uncorrectable, 6332 MIS-CORRECTED, of 9139
